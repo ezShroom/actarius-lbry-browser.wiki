@@ -1,1 +1,2 @@
-Welcome to the actarius-lbry-browser wiki!
+You're here! Well done. You managed to open the unfinished wiki.
+More info soon™.
